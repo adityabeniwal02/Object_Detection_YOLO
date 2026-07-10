@@ -115,7 +115,7 @@ The application detects multiple objects and displays:
 
 ## 👨‍💻 Developer
 
-**Aditya Beniwal**
+**Aarti Manocha**
 
 B.Tech CSE (AI & ML)
 

@@ -25,7 +25,7 @@ with st.sidebar:
     st.write("""
 Detect objects from images using the YOLOv8 Deep Learning Model.
 
-**Developer:** Aditya Beniwal
+**Developer:** Aarti Manocha 
 """)
 
     st.markdown("---")
